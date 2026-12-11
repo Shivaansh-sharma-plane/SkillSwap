@@ -1,0 +1,37 @@
+SKILLSWAP FULL-STACK PROJECT — START HERE (macOS)
+
+REQUIREMENTS
+1. Java JDK 17 or newer
+2. Maven
+3. MySQL Server 8
+4. Node.js 20.19+ or 22.12+
+
+FIRST: SET YOUR MYSQL PASSWORD
+Open Terminal. If your MySQL root password is blank, skip the export below.
+export DB_USER=root
+export DB_PASSWORD='YOUR_MYSQL_PASSWORD'
+
+TERMINAL 1 — BACKEND
+cd [project-folder]/react/skillswap-react/backend
+mvn spring-boot:run
+
+The backend creates the skillswap database and its tables automatically. It seeds the sample skill cards and admin account on a fresh database.
+
+TERMINAL 2 — FRONTEND
+cd [project-folder]/react/skillswap-react
+npm install
+npm run dev
+
+Open http://localhost:5173
+Keep both terminals running.
+
+ADMIN LOGIN
+admin@skillswap.com
+Admin@123
+
+IMPORTANT
+- The admin password is a demo credential. Change it before public deployment.
+- Users/passwords, skills, saved skills and swap requests are stored in MySQL.
+- Passwords are stored as BCrypt hashes, not plain text.
+- Do not open index.html directly; use the Vite dev server.
+- Full details: README_BACKEND.md
